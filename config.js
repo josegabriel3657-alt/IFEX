@@ -8,7 +8,7 @@ const LINKS = {
   instagram: "https://instagram.com/ifexfinanceiro",
   servicos: "#servicos",
   quemSomos: "#sobre",
-  agendamento: "https://calendly.com/ifex-financeira"
+  agendamento: "https://calendly.com/ifexinteligenciafinanceira-26"
 };
 
 // Metadados usados para gerar/consultar SEO (o <head> do index.html já
