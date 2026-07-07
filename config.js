@@ -4,8 +4,8 @@
 // ============================================================
 
 const LINKS = {
-  whatsapp: "https://wa.me/5563900000000",
-  instagram: "https://instagram.com/ifex.financeira",
+  whatsapp: "https://wa.me/5563991165354",
+  instagram: "https://instagram.com/ifexfinanceiro",
   servicos: "#servicos",
   quemSomos: "#sobre",
   agendamento: "https://calendly.com/ifex-financeira"
